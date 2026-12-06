@@ -2,6 +2,8 @@
 
 **FemHack 2026 × Sahulat · Track: AI&DS Basic (Python Tool)**
 
+🚀 **Live app:** [Open Sahulat Booking Planner](https://sahulat-booking.streamlit.app/)
+
 Sahulat Booking Planner is a Python application built on the **Sahulat Data Pack** that lets Pakistani households check catalogue PKR ranges and typical past-booking price bands, match with verified Karachi providers, book free 2-hour slots, track bookings, apply the 2-hour cancellation/no-show policy, and export summary CSV reports in **English** and **Roman Urdu**.
 
 ---
