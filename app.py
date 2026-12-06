@@ -701,13 +701,15 @@ def main() -> None:
     datapack = storage.load_all_datapack()
     try:
         my_bookings, csv_warn = storage.load_my_bookings()
-        if not my_bookings and not csv_warn:
+        if not csv_warn:
             demo_file = config.DATA_DIR / "demo_bookings.csv"
             if demo_file.is_file():
                 demo_bookings, _ = storage.load_my_bookings(demo_file)
-                if demo_bookings:
-                    storage.save_my_bookings(demo_bookings)
-                    my_bookings = demo_bookings
+                existing_ids = {booking["booking_id"] for booking in my_bookings}
+                new_examples = [booking for booking in demo_bookings if booking["booking_id"] not in existing_ids]
+                if new_examples:
+                    my_bookings = my_bookings + new_examples
+                    storage.save_my_bookings(my_bookings)
     except storage.StorageError as exc:
         st.error(str(exc))
         return

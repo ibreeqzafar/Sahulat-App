@@ -8,7 +8,7 @@ Sahulat Booking Planner is a Python application built on the **Sahulat Data Pack
 
 ## Features
 
-On an empty installation, the Streamlit app loads 12 synthetic examples from `data/demo_bookings.csv`. The dashboard labels those rows as demo data. The examples include no contact details and are added only when there are no saved bookings.
+The Streamlit app adds any missing synthetic examples from `data/demo_bookings.csv` alongside saved bookings. The dashboard labels the examples as demo data. The 12 historical examples contain no contact details and use dates before the bookable demo slots.
 
 - **17-Service Catalogue & Typical Band (Data Pack):** Reads `data_pack/clean/services.csv` across 4 categories (`Home Services`, `Health`, `Bills & Top-ups`, `Education`) and calculates the **median** and **25th–75th percentile band** (rounded to nearest PKR 50) from 8,073 past bookings in `data_pack/clean/bookings.csv` (falling back to all areas if `< 5` rows match).
 - **Provider & Slot Matching:** Lists verified/unverified providers covering the chosen service and area sorted by rating, blocks missing combinations (`ER-4`) with alternative area suggestions, and shows only future unbooked slots from `data_pack/clean/provider_availability.csv`.
