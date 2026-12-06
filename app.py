@@ -701,6 +701,13 @@ def main() -> None:
     datapack = storage.load_all_datapack()
     try:
         my_bookings, csv_warn = storage.load_my_bookings()
+        if not my_bookings and not csv_warn:
+            demo_file = config.DATA_DIR / "demo_bookings.csv"
+            if demo_file.is_file():
+                demo_bookings, _ = storage.load_my_bookings(demo_file)
+                if demo_bookings:
+                    storage.save_my_bookings(demo_bookings)
+                    my_bookings = demo_bookings
     except storage.StorageError as exc:
         st.error(str(exc))
         return
@@ -714,6 +721,12 @@ def main() -> None:
     init_session_state(datapack)
     lang = st.session_state["lang"]
     page = render_sidebar()
+    demo_count = sum(booking["booking_id"].startswith("DEMO-") for booking in my_bookings)
+    if demo_count and page in ("home", "bookings", "reports"):
+        if lang == "ur":
+            st.info(f"Demo data: {demo_count} namoonay ki bookings totals aur charts mein shamil hain.")
+        else:
+            st.info(f"Demo data: {demo_count} synthetic bookings are included in totals and charts.")
 
     try:
         if page == "home":

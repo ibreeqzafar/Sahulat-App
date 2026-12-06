@@ -1,0 +1,13 @@
+booking_id,customer_id,customer_name,phone,provider_id,service_id,area,booked_at,scheduled_for,slot,status,est_min_pkr,est_max_pkr,quoted_price_pkr,payment_method,channel,cancelled_at,fee_pkr,refund_pct,notes
+DEMO-01,,Demo customer 01,,P0030,S001,Malir,2026-12-05 12:00:00,2026-12-06,15:00,Completed,2500,6000,4250,Cash on Service,Demo,,0,0,Synthetic example for the dashboard.
+DEMO-02,,Demo customer 02,,P0030,S001,Malir,2026-12-05 12:00:00,2026-12-07,09:00,Completed,2500,6000,4250,Cash on Service,Demo,,0,0,Synthetic example for the dashboard.
+DEMO-03,,Demo customer 03,,P0030,S001,Malir,2026-12-05 12:00:00,2026-12-08,15:00,Cancelled,2500,6000,,Cash on Service,Demo,2026-12-05 13:00:00,0,0,Synthetic example for the dashboard.
+DEMO-04,,Demo customer 04,,P0030,S001,Malir,2026-12-05 12:00:00,2026-12-09,09:00,No-show,2500,6000,,Cash on Service,Demo,,0,100,Synthetic example for the dashboard.
+DEMO-05,,Demo customer 05,,P0052,S003,DHA,2026-12-05 12:00:00,2026-12-06,11:00,Completed,700,2800,1750,Cash on Service,Demo,,0,0,Synthetic example for the dashboard.
+DEMO-06,,Demo customer 06,,P0052,S003,DHA,2026-12-05 12:00:00,2026-12-06,13:00,Completed,700,2800,1750,Cash on Service,Demo,,0,0,Synthetic example for the dashboard.
+DEMO-07,,Demo customer 07,,P0052,S003,DHA,2026-12-05 12:00:00,2026-12-06,17:00,Cancelled,700,2800,,Cash on Service,Demo,2026-12-05 13:00:00,0,0,Synthetic example for the dashboard.
+DEMO-08,,Demo customer 08,,P0001,S004,PECHS,2026-12-05 12:00:00,2026-12-06,11:00,Completed,3000,9000,6000,Cash on Service,Demo,,0,0,Synthetic example for the dashboard.
+DEMO-09,,Demo customer 09,,P0001,S004,PECHS,2026-12-05 12:00:00,2026-12-07,09:00,No-show,3000,9000,,Cash on Service,Demo,,0,100,Synthetic example for the dashboard.
+DEMO-10,,Demo customer 10,,P0035,S007,DHA,2026-12-05 12:00:00,2026-12-06,09:00,Completed,1000,2500,1750,Cash on Service,Demo,,0,0,Synthetic example for the dashboard.
+DEMO-11,,Demo customer 11,,P0035,S007,DHA,2026-12-05 12:00:00,2026-12-07,15:00,Cancelled,1000,2500,,Cash on Service,Demo,2026-12-05 13:00:00,0,0,Synthetic example for the dashboard.
+DEMO-12,,Demo customer 12,,P0003,S017,Gulshan-e-Iqbal,2026-12-05 12:00:00,2026-12-06,09:00,Completed,4000,15000,9500,Cash on Service,Demo,,0,0,Synthetic example for the dashboard.
