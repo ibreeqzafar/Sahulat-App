@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.env.*
+.streamlit/secrets.toml
+*.log
+/data/my_bookings.csv
+/data/my_bookings_backup.csv

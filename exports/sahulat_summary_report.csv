@@ -1,0 +1,18 @@
+service_id,service_name,category,total_bookings,pending,in_progress,completed,cancelled,noshow,total_est_min_pkr,total_est_max_pkr,total_fees_pkr
+S001,AC Repair,Home Services,12,10,0,0,2,0,30000,72000,0
+S002,Electrician,Home Services,0,0,0,0,0,0,0,0,0
+S003,Plumber,Home Services,0,0,0,0,0,0,0,0,0
+S004,Deep Cleaning,Home Services,0,0,0,0,0,0,0,0,0
+S005,Carpenter,Home Services,0,0,0,0,0,0,0,0,0
+S006,Pest Control,Home Services,0,0,0,0,0,0,0,0,0
+S007,GP Consultation,Health,0,0,0,0,0,0,0,0,0
+S008,Lab Test at Home,Health,0,0,0,0,0,0,0,0,0
+S009,Physiotherapy Session,Health,0,0,0,0,0,0,0,0,0
+S010,Dental Check-up,Health,0,0,0,0,0,0,0,0,0
+S011,Electricity Bill,Bills & Top-ups,0,0,0,0,0,0,0,0,0
+S012,Mobile Top-up,Bills & Top-ups,0,0,0,0,0,0,0,0,0
+S013,Internet Bill,Bills & Top-ups,0,0,0,0,0,0,0,0,0
+S014,Gas Bill,Bills & Top-ups,0,0,0,0,0,0,0,0,0
+S015,Home Tutor (Math),Education,0,0,0,0,0,0,0,0,0
+S016,Quran Tutor,Education,0,0,0,0,0,0,0,0,0
+S017,Coding Class,Education,0,0,0,0,0,0,0,0,0
