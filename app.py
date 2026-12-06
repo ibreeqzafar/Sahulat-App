@@ -723,12 +723,6 @@ def main() -> None:
     init_session_state(datapack)
     lang = st.session_state["lang"]
     page = render_sidebar()
-    demo_count = sum(booking["booking_id"].startswith("DEMO-") for booking in my_bookings)
-    if demo_count and page in ("home", "bookings", "reports"):
-        if lang == "ur":
-            st.info(f"Demo data: {demo_count} namoonay ki bookings totals aur charts mein shamil hain.")
-        else:
-            st.info(f"Demo data: {demo_count} synthetic bookings are included in totals and charts.")
 
     try:
         if page == "home":
